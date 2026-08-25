@@ -1,0 +1,11 @@
+.App{
+  height: 100vh;
+}
+.App.dark{
+  background-color: black;
+  color:white;
+}
+.App.green{
+  background-color: green;
+  color: white;
+}
